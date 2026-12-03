@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="140" viewBox="0 0 320 140" role="img" aria-labelledby="titlu">
+  <title id="titlu">Sala Forța</title>
+  <rect width="320" height="140" rx="18" fill="#16324f"/>
+  <path d="M37 49h18v42H37zM58 60h14v20H58zM72 68h34v5H72zM106 60h14v20h-14zM120 49h18v42h-18z" fill="#f3a712"/>
+  <text x="155" y="65" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="700">SALA</text>
+  <text x="155" y="98" fill="#f3a712" font-family="Arial, sans-serif" font-size="29" font-weight="700">FORȚA</text>
+</svg>
