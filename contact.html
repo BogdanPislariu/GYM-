@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Date de contact demonstrative și locația Sălii Forța din Oradea.">
-    <title>Contact | Sala Forța</title>
+    <meta name="description" content="Înscriere demonstrativă și hartă pentru Sala Forța, Oradea.">
+    <title>Contact și înscriere | Sala Forța</title>
 </head>
 <body>
     <header>
@@ -14,10 +14,26 @@
         </nav>
     </header>
     <main>
-        <h1>Contact</h1>
+        <h1>Contact și înscriere</h1>
         <section id="date-contact">
-            <h2>Date de contact demonstrative</h2>
+            <h2>Ne găsești în Oradea</h2>
             <address>Strada Universității 1<br>410087 Oradea<br><a href="tel:+40700000000">0700 000 000 (exemplu)</a><br><a href="mailto:contact@salaforta.example">contact@salaforta.example</a></address>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Universit%C4%83%C8%9Bii+1%2C+410087+Oradea" target="_blank" rel="noreferrer">Deschide locația în Google Maps ↗</a></p>
+            <iframe title="Harta Google Maps — Strada Universității 1, Oradea" src="https://maps.google.com/maps?q=Strada%20Universit%C4%83%C8%9Bii%201%2C%20410087%20Oradea&amp;z=16&amp;output=embed" width="100%" height="320" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+        <section id="inscriere">
+            <h2>Înscrie-te la o clasă</h2>
+            <p>Formular demonstrativ. Câmpurile marcate sunt obligatorii.</p>
+            <form action="#inscriere" method="get">
+                <p><label for="nume">Numele tău</label><br><input id="nume" name="nume" type="text" minlength="2" required></p>
+                <p><label for="email">Adresa de e-mail</label><br><input id="email" name="email" type="email" required></p>
+                <p><label for="telefon">Numărul de telefon</label><br><input id="telefon" name="telefon" type="tel" pattern="[+0-9 ()-]{7,}" title="Folosește cel puțin 7 cifre, spații sau semne + - ( )." required></p>
+                <p><label for="clasa">Clasa preferată</label><br><select id="clasa" name="clasa" required><option value="">Alege o clasă</option><option>Yoga</option><option>Spinning</option><option>Antrenament de forță</option><option>Circuit</option><option>Pilates</option><option>Antrenament funcțional</option></select></p>
+                <p><label for="nivel">Nivelul tău</label><br><select id="nivel" name="nivel" required><option value="">Alege nivelul</option><option>Începător</option><option>Mediu</option><option>Avansat</option></select></p>
+                <fieldset><legend>Tipul abonamentului</legend><label><input type="radio" name="abonament" value="lunar" required> Lunar</label> <label><input type="radio" name="abonament" value="sedinta"> O ședință</label> <label><input type="radio" name="abonament" value="informatii"> Vreau detalii</label></fieldset>
+                <p><label for="mesaj">Mesajul tău</label><br><textarea id="mesaj" name="mesaj" rows="4" minlength="10" required></textarea></p>
+                <button type="submit">Trimite cererea</button>
+            </form>
         </section>
     </main>
     <footer><p>&copy; 2026 Sala Forța · <a href="mailto:contact@salaforta.example">contact@salaforta.example</a> (adresă demonstrativă)</p></footer>

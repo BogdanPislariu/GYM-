@@ -1,0 +1,12 @@
+1. Browserul este clientul: cere o pagină web. Serverul primește cererea și trimite fișierele site-ului.
+2. HTML descrie conținutul și structura, CSS controlează aspectul, iar JavaScript adaugă comportamente și interacțiuni.
+3. Eticheta este marcajul, elementul este eticheta împreună cu conținutul și închiderea, iar atributul oferă informații suplimentare. Exemplu: în <a href="clase.html">Clase</a>, <a> este eticheta, întregul fragment este elementul, iar href este atributul.
+4. <head> conține metadate și titlul paginii; <body> conține conținutul afișat utilizatorului.
+5. Fără <meta charset="UTF-8">, caracterele românești pot fi afișate incorect.
+6. Titlurile descriu ierarhia conținutului, nu dimensiunea textului. Un h4 ales doar pentru că este mai mic strică ordinea semantică.
+7. <ul> se folosește când ordinea elementelor nu contează, iar <ol> când pașii sau pozițiile trebuie păstrate în ordine.
+8. ../ înseamnă „urcă un nivel în structura de foldere”; de exemplu ../index.html indică index.html din folderul părinte.
+9. alt oferă descrierea imaginii pentru cititoare de ecran și dacă imaginea nu se încarcă. Textul trebuie să descrie imaginea, nu să spună doar „poză”.
+10. <section> grupează conținut tematic al unei pagini și are de obicei un titlu; <article> este un conținut autonom, care poate avea sens și separat.
+11. <a> exprimă navigarea către o adresă sau pagină; <button> declanșează o acțiune în pagina curentă.
+12. Verificăm structura în Developer Tools și folosim validatorul W3C (validator.w3.org) pentru a găsi erori HTML.
